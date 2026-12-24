@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "baichuang": {
+      "command": "node",
+      "args": ["/absolute/path/to/baichuang-mcp/bin/baichuang-mcp.js"],
+      "env": {
+        "BAICHUANG_API_BASE": "http://127.0.0.1:18080",
+        "BAICHUANG_API_KEY": "your_team_api_key_here"
+      }
+    }
+  }
+}

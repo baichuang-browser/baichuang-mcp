@@ -1,0 +1,41 @@
+{
+  "name": "baichuang-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for Baichuang Browser — manage isolated multi-profile browsers, proxies, autofill, and RPA workflows via stdio JSON-RPC 2.0.",
+  "license": "MIT",
+  "bin": {
+    "baichuang-mcp": "./bin/baichuang-mcp.js"
+  },
+  "files": [
+    "bin/baichuang-mcp.js",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/baichuang-mcp.js",
+    "test": "node --test ./test/baichuang-mcp.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "browser-automation",
+    "multi-profile-browser",
+    "playwright",
+    "cdp",
+    "rpa",
+    "ai-agent",
+    "baichuang"
+  ],
+  "homepage": "https://baichuang.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baichuang-browser/baichuang-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/baichuang-browser/baichuang-mcp/issues"
+  }
+}
